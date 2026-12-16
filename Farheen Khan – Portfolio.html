@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Farheen Khan – Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website for Farheen Khan, a Delhi based web and email marketing beginner. Has a rotating 3D ring of linked skills, flip cards for services, a skill match tool, an email subject line writer, an animated FK monogram logo, education, and email and WhatsApp contact buttons. Neon purple design with dark and light modes.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f5f5f9;--ink:#15101f;--card:#ffffff;--line:#e0dcee;--or:#7c2ae8;--or2:#c026d3;--mut:#5a5470;--nav:rgba(245,245,249,.9);--lav:#d946ef;--glow:rgba(124,42,232,.22);--alt:#15101f;--altc:#c084fc;--altb:#3b1a78;--ot:#6d1fd1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#07040f;--ink:#f3eeff;--card:#120a22;--line:#2c1b4d;--mut:#b3a6d1;--nav:rgba(7,4,15,.88);--or:#a855f7;--or2:#d946ef;--lav:#e879f9;--glow:rgba(168,85,247,.32);--alt:#0b0618;--altc:#d8b4fe;--altb:#c084fc;--ot:#c084fc}}
+:root[data-theme="dark"]{--bg:#07040f;--ink:#f3eeff;--card:#120a22;--line:#2c1b4d;--mut:#b3a6d1;--nav:rgba(7,4,15,.88);--or:#a855f7;--or2:#d946ef;--lav:#e879f9;--glow:rgba(168,85,247,.32);--alt:#0b0618;--altc:#d8b4fe;--altb:#c084fc;--ot:#c084fc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{margin:0;background:radial-gradient(circle at 85% 6%,var(--glow),transparent 45%) no-repeat,radial-gradient(circle at 5% 55%,var(--glow),transparent 38%) no-repeat,var(--bg);color:var(--ink);font:16px/1.65 "Trebuchet MS","Segoe UI",system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;margin:0;line-height:1.1}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:10;background:var(--nav);backdrop-filter:blur(8px);border-bottom:2px solid var(--or);padding-top:env(safe-area-inset-top,0px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:58px}
+nav b{font:700 1.15rem Georgia,serif;color:var(--ot);white-space:nowrap}
+.nl{flex:1;min-width:0}.ctl{flex:none}
+.tg{border:2px solid var(--or);background:transparent;color:var(--ink);border-radius:999px;padding:4px 12px;font-weight:700;font-size:.82rem;font-family:inherit;cursor:pointer;white-space:nowrap}
+.tg:hover,.tg:focus-visible{background:var(--or);color:#fff;outline:none}
+nav div{display:flex;gap:16px;overflow-x:auto}
+nav a{text-decoration:none;font-weight:700;font-size:.92rem;white-space:nowrap}
+nav a:hover,nav a:focus-visible{color:var(--or);outline:none}
+.hero{min-height:88vh;display:flex;align-items:center;gap:20px;padding:50px 0;position:relative;z-index:0}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(34px);opacity:.55;z-index:-1;animation:fl 9s ease-in-out infinite}
+.hero::before{right:-30px;top:10%;width:260px;height:260px;background:radial-gradient(circle at 30% 30%,var(--or2),var(--or) 65%,transparent 72%)}
+.hero::after{left:-30px;bottom:8%;width:190px;height:190px;background:var(--or);animation-delay:-4s}
+@keyframes fl{50%{transform:translateY(-30px) scale(1.08)}}
+@keyframes flow{to{background-position:200% center}}
+.hero h1{font-size:clamp(3rem,11vw,7rem);letter-spacing:-.03em;transform:rotateX(0) rotateY(0);transition:transform .2s;transform-style:preserve-3d;text-shadow:0 0 0 var(--or)}
+.hero h1 em{font-style:normal;display:block;transform:translateZ(40px);background:linear-gradient(90deg,var(--or),var(--or2),var(--or));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:flow 6s linear infinite;filter:drop-shadow(0 0 16px var(--glow))}
+.hero p{max-width:38ch;color:var(--mut);font-size:1.1rem;margin:18px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{border:2px solid var(--or);background:linear-gradient(135deg,var(--or),var(--or2));color:#fff;box-shadow:0 4px 18px var(--glow);font-weight:700;font-size:15px;font-family:inherit;padding:12px 22px;border-radius:999px;cursor:pointer;text-decoration:none;transition:transform .25s,box-shadow .25s}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:none}
+.btn:hover,.btn:focus-visible{transform:translateY(-3px) rotateX(14deg);box-shadow:0 0 28px var(--or);outline:none}
+section{padding:56px 0}
+h2{font-size:2.2rem;margin-bottom:22px}
+h2::after{content:"";display:block;width:70px;height:5px;background:var(--or);margin-top:8px;border-radius:3px;box-shadow:78px 0 0 var(--lav)}
+.box{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--or);border-radius:14px;padding:22px;box-shadow:0 8px 30px rgba(0,0,0,.12),0 0 26px -8px var(--or);transition:box-shadow .3s}
+.box:hover{box-shadow:0 12px 34px rgba(0,0,0,.18),0 0 28px -4px var(--or)}
+.ringwrap{height:260px;perspective:1000px;display:grid;place-items:center;margin-top:10px}
+.ring{width:150px;height:84px;position:relative;transform-style:preserve-3d;animation:rot 26s linear infinite}
+.ringwrap:hover .ring,.ringwrap:focus-within .ring{animation-play-state:paused}
+.ring a{position:absolute;inset:0;display:grid;place-items:center;text-align:center;text-decoration:none;font-weight:700;border-radius:12px;background:linear-gradient(135deg,var(--or),var(--or2));color:#fff;border:3px solid var(--altb);box-shadow:0 0 22px var(--glow);transform:rotateY(calc(var(--i)*45deg)) translateZ(260px);backface-visibility:visible}
+.ring a:nth-child(even){background:var(--alt);color:var(--altc);border-color:var(--altb)}
+.ring a:hover,.ring a:focus-visible{outline:3px solid var(--ink)}
+@keyframes rot{from{transform:rotateX(-8deg) rotateY(0)}to{transform:rotateX(-8deg) rotateY(-360deg)}}
+.hint{color:var(--mut);font-size:.9rem;text-align:center;margin:6px 0 0}
+body{transition:background-color .5s,color .5s}
+.logo{display:flex;align-items:center;gap:8px}.mini{filter:drop-shadow(0 0 6px var(--or));flex:none}
+.ht{flex:1.2;min-width:0;perspective:900px}
+.hero p.role{font:700 1.35rem Georgia,serif;color:var(--ot);margin:14px 0 0;min-height:1.7em;max-width:none}
+.caret{display:inline-block;width:3px;height:1.1em;background:var(--or);margin-left:3px;vertical-align:-.15em;animation:blink 1s steps(1) infinite}
+.ew{position:relative;width:min(300px,80vw);aspect-ratio:1;flex:none;transform-style:preserve-3d;transition:transform .15s}
+.ew::before{content:"";position:absolute;inset:-5%;border:2px dashed var(--or);border-radius:50%;opacity:.5;animation:sp 26s linear infinite}
+.ew::after{content:"";position:absolute;inset:10%;border-radius:50%;background:radial-gradient(circle,var(--glow),transparent 70%);z-index:-1}
+.emblem{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 12px var(--or));animation:bob 6s ease-in-out infinite}
+.emblem use{stroke-dasharray:1 1;stroke-dashoffset:1;animation:draw 2.6s .3s ease forwards}
+@keyframes blink{50%{opacity:0}}@keyframes sp{to{transform:rotate(360deg)}}@keyframes bob{50%{transform:translateY(-12px)}}@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes up{from{opacity:0;transform:translateY(26px)}}@keyframes fade{from{opacity:0;filter:blur(10px);letter-spacing:.18em}}@keyframes mq{to{transform:translateX(-50%)}}
+.hero h1{animation:fade 1.2s ease both}
+.ht p,.ht .btns{animation:up .9s .6s both}
+.marq{overflow:hidden;padding:14px 0;border-block:1px solid var(--line);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.mt{display:flex;width:max-content;animation:mq 24s linear infinite;font:700 1.2rem Georgia,serif;color:var(--ot)}
+.mt span{padding-right:40px}.mt span::after{content:"✦";margin-left:40px;color:var(--or2)}
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.bento .box{border-left:1px solid var(--line);border-top:4px solid var(--or)}
+.bento span{display:block;font:700 1.15rem Georgia,serif;margin-top:6px}
+.box{transition:opacity .7s,transform .7s,background-color .5s,border-color .5s,box-shadow .3s}
+.flip{transition:opacity .7s,transform .7s}
+.rv .box,.rv .flip{opacity:0;transform:translateY(34px) rotateX(12deg) scale(.96)}
+.rv.on .box,.rv.on .flip{opacity:1;transform:none}
+.rv.on .box:nth-child(2),.rv.on .flip:nth-child(2){transition-delay:.12s}
+.rv.on .box:nth-child(3),.rv.on .flip:nth-child(3){transition-delay:.24s}
+.rv.on .flip:nth-child(4){transition-delay:.36s}
+.rv h2{clip-path:inset(0 100% 0 0);transition:clip-path .9s ease .1s}
+.rv.on h2{clip-path:inset(0)}
+.inp{display:block;width:100%;padding:12px;margin:8px 0;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:inherit}
+.inp:focus{outline:none;border-color:var(--or)}
+.fb{margin-top:16px;padding:14px;border:1px dashed var(--or);border-radius:12px;text-align:left}.fb div{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:8px}.fb code{user-select:all;word-break:break-all}
+.lk i{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:7px;background:rgba(255,255,255,.22);font:700 .78rem Georgia,serif;font-style:normal;margin-right:8px}
+.fb{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:560px;margin:0 auto;z-index:50;background:var(--card);padding:14px 48px 14px 14px;border-style:solid;box-shadow:0 10px 40px rgba(0,0,0,.35),0 0 24px -4px var(--or)}
+.fb[hidden]{display:none}
+.btn.alt.lk i{background:var(--glow);color:var(--ink)}
+.line{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s}
+.line:hover,.line:focus-visible{transform:translateX(6px);border-color:var(--or);box-shadow:0 0 16px -4px var(--or);outline:none}
+@media(max-width:760px){.hero{flex-direction:column}.ew{align-self:center}.bento{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.rv .box,.rv .flip{opacity:1;transform:none;transition:none}.rv h2{clip-path:none;transition:none}.hero h1,.ht p,.ht .btns,.mt,.emblem,.ew::before,.caret{animation:none}.emblem use{animation:none;stroke-dashoffset:0}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;perspective:1000px}
+.flip{height:210px;cursor:pointer;background:none;border:0;padding:0;font:inherit;color:inherit;text-align:left;perspective:800px}
+.flip>span{display:block;position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .7s}
+.flip.on>span,.flip:hover>span,.flip:focus-visible>span{transform:rotateY(180deg)}
+.flip:focus-visible{outline:3px solid var(--or);border-radius:14px}
+.flip i{position:absolute;inset:0;backface-visibility:hidden;border-radius:14px;padding:20px;font-style:normal;display:flex;flex-direction:column;justify-content:center;border:2px solid var(--or)}
+.flip .fr{background:var(--alt);color:var(--altc);font:700 1.3rem Georgia,serif}
+.flip .bk{background:linear-gradient(135deg,var(--or),var(--or2));color:#fff;transform:rotateY(180deg)}
+textarea{width:100%;min-height:100px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:12px;font:inherit;resize:vertical}
+textarea:focus{outline:none;border-color:var(--or)}
+.bar{height:14px;border-radius:99px;background:var(--line);overflow:hidden;margin:14px 0 8px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--or),var(--or2));transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.tag{display:inline-block;margin:3px 6px 3px 0;padding:3px 10px;border-radius:99px;font-size:.85rem;border:1px solid var(--or)}
+.tag.no{border-style:dashed;color:var(--mut);border-color:var(--mut)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}th{color:var(--ot)}
+.contact{text-align:center}
+.contact .btns{justify-content:center;margin-top:18px}
+.big{font:700 clamp(1.8rem,5vw,3rem) Georgia,serif;margin-bottom:8px}
+footer{padding:30px 0 50px;text-align:center;color:var(--mut)}
+@media(max-width:760px){.ring{width:110px;height:64px}.ring a{transform:rotateY(calc(var(--i)*45deg)) translateZ(190px);font-size:.8rem}.ringwrap{height:200px}}
+@media(prefers-reduced-motion:reduce){.ring{animation:none;transform:rotateX(-8deg)}html{scroll-behavior:auto}.flip>span,.btn{transition:none}.hero::before,.hero::after,.hero h1 em{animation:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="fkg" gradientUnits="userSpaceOnUse" x1="10" y1="5" x2="90" y2="95"><stop offset="0" style="stop-color:var(--or)"/><stop offset="1" style="stop-color:var(--or2)"/></linearGradient><symbol id="fk" viewBox="0 0 100 100"><g fill="none" stroke="url(#fkg)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M50 5 89 27.5V72.5L50 95 11 72.5V27.5Z"/><path pathLength="1" d="M30 72V30H50M30 50H46"/><path pathLength="1" d="M56 30V72M74 30L56 52 74 72"/></g></symbol></defs></svg>
+<nav><div class="wrap"><a class="logo" href="#top" aria-label="Farheen Khan"><svg class="mini" viewBox="0 0 100 100" width="34" height="34" aria-hidden="true"><use href="#fk"/></svg><b>Farheen Khan</b></a><div class="nl"><a href="#about">About</a><a href="#skills">Skills</a><a href="#services">Services</a><a href="#tool">Tool</a><a href="#contact">Contact</a></div><div class="ctl"><button class="tg" id="th" type="button"></button> <button class="tg" id="lg" type="button"></button></div></div></nav>
+
+<main class="wrap">
+<header class="hero" id="top">
+  <div class="ht"><h1 id="name">Farheen <em>Khan</em></h1><p class="role"><span class="nt" id="role"></span><i class="caret"></i></p>
+  <p>I build simple web pages, WordPress sites and email campaigns. Based in Delhi, always learning something new.</p>
+  <div class="btns"><a class="btn" href="#contact">Hire me</a><a class="btn alt" href="#skills">See my skills</a><a class="btn alt lk" data-c="mail" href="#contact" target="_blank" rel="noopener"><i>@</i>Email me</a><a class="btn alt lk" data-c="wa" href="#contact" target="_blank" rel="noopener"><i>W</i>WhatsApp</a><a class="btn alt lk" data-c="li" href="https://www.linkedin.com/in/farheen-usman-803841456" target="_blank" rel="noopener"><i>in</i>LinkedIn</a><a class="btn alt lk" href="https://claude.ai/artifact/D4zhLGAu9o1pgQudVkXwtK" target="_blank" rel="noopener"><i>B</i>Blog</a></div></div><div class="ew" aria-hidden="true"><svg class="emblem" viewBox="0 0 100 100"><use href="#fk"/></svg></div>
+</header><div class="marq" aria-hidden="true"><div class="mt" id="mt"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>WordPress</span><span>Brevo</span><span>MS Word</span><span>MS Excel</span><span>PowerPoint</span></div></div>
+
+<section id="about"><h2>About me</h2>
+  <div class="box">
+    <p style="margin-top:0">To make contribution in the organization with best of my ability and also to develop new skills during the interaction to achieve new heights.</p>
+    </div><div class="bento"><div class="box"><strong>Languages:</strong><span>English, Hindi, Urdu</span></div><div class="box"><strong>Nationality:</strong><span>Indian</span></div><div class="box"><strong>Location:</strong><span>Delhi, India</span></div></div><div hidden>
+  </div>
+</section>
+
+<section id="skills"><h2>Skills</h2>
+  <div class="ringwrap"><div class="ring">
+    <a style="--i:0" href="https://support.microsoft.com/word" target="_blank" rel="noopener">MS Word</a>
+    <a style="--i:1" href="https://support.microsoft.com/excel" target="_blank" rel="noopener">MS Excel</a>
+    <a style="--i:2" href="https://support.microsoft.com/powerpoint" target="_blank" rel="noopener">PowerPoint</a>
+    <a style="--i:3" href="https://developer.mozilla.org/docs/Web/HTML" target="_blank" rel="noopener">HTML</a>
+    <a style="--i:4" href="https://developer.mozilla.org/docs/Web/CSS" target="_blank" rel="noopener">CSS</a>
+    <a style="--i:5" href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank" rel="noopener">JavaScript</a>
+    <a style="--i:6" href="https://wordpress.org" target="_blank" rel="noopener">WordPress</a>
+    <a style="--i:7" href="https://www.brevo.com" target="_blank" rel="noopener">Email marketing (Brevo)</a>
+  </div></div>
+  <p class="hint">Hover to pause, then click a skill to open its official page.</p>
+</section>
+
+<section id="services"><h2>What I can do for you</h2>
+  <div class="grid">
+    <button class="flip"><span><i class="fr">WordPress pages</i><i class="bk">Set up and update pages and posts on a WordPress site.</i></span></button>
+    <button class="flip"><span><i class="fr">Email campaigns</i><i class="bk">Create and send email campaigns using Brevo.</i></span></button>
+    <button class="flip"><span><i class="fr">Simple web pages</i><i class="bk">Build clean pages with HTML, CSS and a little JavaScript.</i></span></button>
+    <button class="flip"><span><i class="fr">Office work</i><i class="bk">Prepare documents, spreadsheets and slides in Word, Excel and PowerPoint.</i></span></button>
+  </div>
+  <p class="hint">Hover or tap a card to flip it.</p>
+</section>
+
+<section id="education"><h2>Education</h2>
+  <div class="box scroll"><table><thead><tr><th>S.No.</th><th>Qualification</th><th>University / Board</th></tr></thead><tbody><tr><td>1</td><td>Bachelor of Arts (Graduate)</td><td>University of Delhi (DU)</td></tr></tbody></table></div>
+</section>
+
+<section id="tool"><h2>Skill match tool</h2>
+  <div class="box">
+    <p style="margin-top:0">Paste a job description to see how well my skills fit it.</p>
+    <textarea id="jd" placeholder="Example: We need someone with WordPress, HTML, CSS and email marketing experience..."></textarea>
+    <div class="btns" style="margin-top:12px"><button class="btn" id="go">Check match</button></div>
+    <div id="out" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="writer"><h2>Subject line writer</h2><div class="box"><p style="margin-top:0">Type your email topic and pick a tone to get ready-to-use subject lines.</p><input class="inp" id="tp" maxlength="60" aria-label="Topic"><select class="inp" id="tn" aria-label="Tone"><option value="fr">Friendly</option><option value="ur">Urgent</option><option value="pr">Professional</option></select><div class="btns" style="margin-top:12px"><button class="btn" id="wg" type="button">Write subject lines</button></div><div id="wo" aria-live="polite"></div></div></section>
+<section id="contact" class="contact"><div class="box">
+  <div class="big">Let’s work together</div>
+  <p style="margin:0;color:var(--mut)">Choose how you would like to reach me.</p>
+  <div class="btns"><a class="btn lk" data-c="mail" href="#contact" target="_blank" rel="noopener"><i>@</i>Email me</a><a class="btn lk" data-c="wa" href="#contact" target="_blank" rel="noopener"><i>W</i>WhatsApp</a><a class="btn lk" data-c="li" href="https://www.linkedin.com/in/farheen-usman-803841456" target="_blank" rel="noopener"><i>in</i>LinkedIn</a><a class="btn lk" href="https://claude.ai/artifact/D4zhLGAu9o1pgQudVkXwtK" target="_blank" rel="noopener"><i>B</i>My Blog page</a><a class="btn lk" data-c="blog" href="https://deliciousdailyrecipes26.blogspot.com" target="_blank" rel="noopener"><i>✎</i>Blogger</a></div><div id="fb" class="fb" hidden></div>
+</div></section>
+</main>
+<footer>I hereby declare that the above information is true to the best of my knowledge. · Farheen Khan, Delhi</footer>
+
+<script>
+(function(){
+  var d={call:'tel:+91'+'7011039377',mail:'https://mail.google.com/mail/?view=cm&fs=1&to='+['usmanfarheen590','gmail.com'].join('@'),wa:'https://wa.me/91'+'7011039377',li:'https://www.linkedin.com/in/farheen-usman-803841456',blog:'https://deliciousdailyrecipes26.blogspot.com'};
+  function showFb(){hi['Didn’t open? Copy it from here:']='नहीं खुला? यहाँ से कॉपी करें:';hi['Copy']='कॉपी करें';var f=document.getElementById('fb'),s=document.createElement('strong');if(f.parentNode!==document.body)document.body.appendChild(f);f.innerHTML='';s.textContent=T('Didn’t open? Copy it from here:');f.appendChild(s);[['Email',['usmanfarheen590','gmail.com'].join('@')],['WhatsApp','+91 '+'7011039377'],['LinkedIn','https://www.linkedin.com/in/farheen-usman-803841456'],['Blog','https://deliciousdailyrecipes26.blogspot.com']].forEach(function(r){var row=document.createElement('div'),l=document.createElement('span'),c=document.createElement('code'),b=document.createElement('button');l.textContent=r[0]+':';c.textContent=r[1];b.type='button';b.className='tg';b.textContent=T('Copy');b.addEventListener('click',function(){try{navigator.clipboard.writeText(r[1]).then(function(){b.textContent=T('Copied!')},function(){})}catch(e){}});row.appendChild(l);row.appendChild(c);row.appendChild(b);if(r[0]==='Email'){hi['Open mail app']='मेल ऐप खोलें';var m=document.createElement('a');m.href='mailto:'+r[1];m.textContent=T('Open mail app');m.className='tg';m.style.textDecoration='none';row.appendChild(m)}f.appendChild(row)});var x=document.createElement('button');x.type='button';x.className='tg';x.textContent='✕';x.setAttribute('aria-label','Close');x.style.cssText='position:absolute;top:8px;right:8px;padding:2px 9px';x.addEventListener('click',function(){f.hidden=true});f.appendChild(x);f.hidden=false}
+  document.querySelectorAll('[data-c]').forEach(function(b){b.href=d[b.dataset.c];b.addEventListener('click',function(){var left=false,f=function(){left=true};window.addEventListener('blur',f,{once:true});document.addEventListener('visibilitychange',f,{once:true});setTimeout(function(){window.removeEventListener('blur',f);document.removeEventListener('visibilitychange',f);if(!left)showFb()},900)})});
+  document.querySelectorAll('.flip').forEach(function(f){f.addEventListener('click',function(){f.classList.toggle('on')})});
+  var hi={'Farheen':'फरहीन','Khan':'खान','Farheen Khan':'फरहीन खान','About':'परिचय','Skills':'कौशल','Services':'सेवाएँ','Tool':'टूल','Contact':'संपर्क',
+  'I build simple web pages, WordPress sites and email campaigns. Based in Delhi, always learning something new.':'मैं सरल वेब पेज, वर्डप्रेस साइट और ईमेल कैंपेन बनाती हूँ। दिल्ली में रहती हूँ और हमेशा कुछ नया सीखती रहती हूँ।',
+  'Hire me':'मुझे काम दें','See my skills':'मेरे कौशल देखें','About me':'मेरे बारे में',
+  'To make contribution in the organization with best of my ability and also to develop new skills during the interaction to achieve new heights.':'संगठन में अपनी पूरी क्षमता से योगदान देना और इस दौरान नए कौशल सीखकर नई ऊँचाइयाँ हासिल करना।',
+  'Languages:':'भाषाएँ:','English, Hindi, Urdu':'अंग्रेज़ी, हिंदी, उर्दू','Nationality:':'राष्ट्रीयता:','Indian':'भारतीय','Location:':'स्थान:','Delhi, India':'दिल्ली, भारत',
+  'Hover to pause, then click a skill to open its official page.':'रोकने के लिए माउस ऊपर ले जाएँ, फिर किसी कौशल पर क्लिक करके उसका आधिकारिक पेज खोलें।',
+  'What I can do for you':'मैं आपके लिए क्या कर सकती हूँ','WordPress pages':'वर्डप्रेस पेज','Email campaigns':'ईमेल कैंपेन','Simple web pages':'सरल वेब पेज','Office work':'ऑफिस का काम',
+  'Set up and update pages and posts on a WordPress site.':'वर्डप्रेस साइट पर पेज और पोस्ट बनाना और अपडेट करना।','Create and send email campaigns using Brevo.':'Brevo से ईमेल कैंपेन बनाना और भेजना।',
+  'Build clean pages with HTML, CSS and a little JavaScript.':'HTML, CSS और थोड़े JavaScript से साफ़-सुथरे पेज बनाना।','Prepare documents, spreadsheets and slides in Word, Excel and PowerPoint.':'Word, Excel और PowerPoint में दस्तावेज़, स्प्रेडशीट और स्लाइड तैयार करना।',
+  'Hover or tap a card to flip it.':'कार्ड पलटने के लिए उस पर माउस ले जाएँ या टैप करें।',
+  'Education':'शिक्षा','S.No.':'क्र.सं.','Qualification':'योग्यता','University / Board':'विश्वविद्यालय / बोर्ड','Year':'वर्ष',
+  'Skill match tool':'कौशल मिलान टूल','Paste a job description to see how well my skills fit it.':'नौकरी का विवरण (job description) पेस्ट करें और देखें कि मेरे कौशल कितने मेल खाते हैं।','Check match':'मिलान जाँचें',
+  'Let’s work together':'आइए साथ काम करें','Choose how you would like to reach me.':'चुनें कि आप मुझसे कैसे संपर्क करना चाहेंगे।','Call me':'कॉल करें','Email me':'ईमेल करें',
+  'I hereby declare that the above information is true to the best of my knowledge. · Farheen Khan, Delhi':'मैं घोषणा करती हूँ कि ऊपर दी गई जानकारी मेरी जानकारी के अनुसार सत्य है। · फरहीन खान, दिल्ली',
+  'Paste a job description first.':'पहले नौकरी का विवरण पेस्ट करें।','% match':'% मेल','Skills that match:':'मेल खाने वाले कौशल:','None found':'कोई नहीं मिला','Asked for, still to learn:':'माँगे गए, जो अभी सीखने हैं:','No matching skills found. Try adding tools like HTML, WordPress or Excel.':'कोई मेल खाता कौशल नहीं मिला। HTML, WordPress या Excel जैसे टूल का नाम जोड़कर देखें।'};
+  var lang='en',orig=new Map(),root=document.documentElement,thB=document.getElementById('th'),lgB=document.getElementById('lg'),ta=document.getElementById('jd');
+  function T(s){return lang==='hi'&&hi[s]?hi[s]:s}
+  function store(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
+  function curTheme(){return root.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
+  function ctl(){var dk=curTheme()==='dark';thB.textContent=lang==='hi'?(dk?'लाइट मोड':'डार्क मोड'):(dk?'Light mode':'Dark mode');lgB.textContent=lang==='hi'?'English':'हिंदी'}
+  function apply(){
+    var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null),n,list=[];while(n=w.nextNode())list.push(n);
+    list.forEach(function(n){var p=n.parentNode;if(p.closest('script,style,.ctl,.nt,.mt,#wo,#fb'))return;if(!orig.has(n))orig.set(n,n.nodeValue);var o=orig.get(n),k=o.trim();n.nodeValue=(lang==='hi'&&hi[k])?o.replace(k,hi[k]):o});
+    ta.placeholder=lang==='hi'?'उदाहरण: हमें वर्डप्रेस, HTML, CSS और ईमेल मार्केटिंग जानने वाला चाहिए...':'Example: We need someone with WordPress, HTML, CSS and email marketing experience...';
+    document.title=lang==='hi'?'फरहीन खान – पोर्टफोलियो':'Farheen Khan – Portfolio';root.lang=lang==='hi'?'hi':'en';ctl();var tpE=document.getElementById('tp');if(tpE)tpE.placeholder=lang==='hi'?'उदाहरण: दिवाली सेल, 20% छूट':'Example: Diwali sale, 20% off';ci=0;del=false;ri=0;if(rm)tick();
+  }
+  thB.addEventListener('click',function(){var t=curTheme()==='dark'?'light':'dark';root.dataset.theme=t;store('fk-theme',t);ctl()});
+  lgB.addEventListener('click',function(){lang=lang==='hi'?'en':'hi';store('fk-lang',lang);document.getElementById('out').innerHTML='';apply()});
+  var st=load('fk-theme');if(st==='light'||st==='dark')root.dataset.theme=st;
+  if(load('fk-lang')==='hi')lang='hi';
+  apply();
+  var hi2={'Subject line writer':'सब्जेक्ट लाइन राइटर','Type your email topic and pick a tone to get ready-to-use subject lines.':'अपने ईमेल का विषय लिखें और टोन चुनें, तैयार सब्जेक्ट लाइन मिल जाएँगी।','Write subject lines':'सब्जेक्ट लाइन लिखें','Friendly':'दोस्ताना','Urgent':'ज़रूरी','Professional':'प्रोफेशनल','Click a line to copy it.':'कॉपी करने के लिए किसी लाइन पर क्लिक करें।','Copied!':'कॉपी हो गया!','Type a topic first.':'पहले विषय लिखें।'};
+  hi['Bachelor of Arts (Graduate)']='स्नातक (बैचलर ऑफ आर्ट्स)';hi['University of Delhi (DU)']='दिल्ली विश्वविद्यालय (DU)';for(var k in hi2)hi[k]=hi2[k];
+  var roles={en:['Web builder','WordPress learner','Email marketer','Always learning'],hi:['वेब बिल्डर','वर्डप्रेस सीखने वाली','ईमेल मार्केटर','हमेशा सीखती हुई']},ri=0,ci=0,del=false,rEl=document.getElementById('role'),rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function tick(){var r=roles[lang==='hi'?'hi':'en'],w=r[ri%r.length],t;if(rm){rEl.textContent=w;return}ci+=del?-1:1;rEl.textContent=w.slice(0,ci);t=del?40:90;if(!del&&ci>=w.length){del=true;t=1400}else if(del&&ci<=0){del=false;ri++;t=300}setTimeout(tick,t)}
+  var mt=document.getElementById('mt');mt.innerHTML+=mt.innerHTML;
+  var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.12});
+  document.querySelectorAll('main section').forEach(function(s){s.classList.add('rv');io.observe(s)});
+  var ew=document.querySelector('.ew'),hh=document.querySelector('.hero');
+  hh.addEventListener('mousemove',function(e){var r=hh.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;ew.style.transform='perspective(700px) rotateY('+(x*34)+'deg) rotateX('+(-y*34)+'deg)'});
+  hh.addEventListener('mouseleave',function(){ew.style.transform=''});
+  var tpl={fr:{en:['Hey! {t} is here 🎉','You’ll love this: {t}','Psst… we saved {t} for you','{t}? Yes, please!','A little something for you: {t}'],hi:['नमस्ते! {t} आ गया 🎉','आपको यह पसंद आएगा: {t}','{t}? बिल्कुल!','आपके लिए खास: {t}','ज़रा देखिए: {t}']},ur:{en:['Last chance: {t}','Ends tonight: {t}','Don’t miss out – {t}','Only a few hours left for {t}','Act now: {t}'],hi:['आख़िरी मौका: {t}','आज रात खत्म: {t}','मौका न चूकें – {t}','{t} के बस कुछ घंटे बाकी','अभी करें: {t}']},pr:{en:['Introducing {t}','Update: {t}','{t} – everything you need to know','Your guide to {t}','Announcement: {t}'],hi:['पेश है {t}','अपडेट: {t}','{t} – जानने योग्य सब कुछ','{t} के लिए आपकी गाइड','घोषणा: {t}']}};
+  document.getElementById('wg').addEventListener('click',function(){
+    var t=document.getElementById('tp').value.trim(),o=document.getElementById('wo'),L=lang==='hi'?'hi':'en',p=document.createElement('p');
+    o.innerHTML='';
+    if(!t){p.textContent=T('Type a topic first.');o.appendChild(p);return}
+    p.className='hint';p.style.textAlign='left';p.textContent=T('Click a line to copy it.');o.appendChild(p);
+    tpl[document.getElementById('tn').value][L].forEach(function(s,i){var b=document.createElement('button');b.type='button';b.className='line';b.textContent=s.replace('{t}',function(){return t});b.style.animation='up .6s '+(i*.1)+'s both';b.addEventListener('click',function(){var v=b.textContent;try{navigator.clipboard.writeText(v).then(function(){b.textContent=T('Copied!');setTimeout(function(){b.textContent=v},1200)},function(){})}catch(e){}});o.appendChild(b)});
+  });
+  lgB.addEventListener('click',function(){document.getElementById('wo').innerHTML='';document.getElementById('fb').hidden=true});
+  apply();if(!rm)tick();
+  var h=document.querySelector('.hero');
+  h.addEventListener('mousemove',function(e){var r=h.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;document.getElementById('name').style.transform='rotateY('+(x*14)+'deg) rotateX('+(-y*14)+'deg)'});
+  h.addEventListener('mouseleave',function(){document.getElementById('name').style.transform=''});
+  var skills={'MS Word':['word','documentation','typing'],'MS Excel':['excel','spreadsheet','data entry','mis'],'PowerPoint':['powerpoint','ppt','presentation','slides'],'HTML':['html'],'CSS':['css','styling'],'JavaScript':['javascript','js ','js,','js.'],'WordPress':['wordpress','cms'],'Email marketing (Brevo)':['email marketing','brevo','newsletter','mailchimp','campaign']};
+  document.getElementById('go').addEventListener('click',function(){
+    var t=' '+document.getElementById('jd').value.toLowerCase()+' ',out=document.getElementById('out');
+    if(t.trim().length<3){out.innerHTML='<p>'+T('Paste a job description first.')+'</p>';return}
+    var hit=[];Object.keys(skills).forEach(function(k){if(skills[k].some(function(w){return t.indexOf(w)>-1}))hit.push(k)});
+    var extra=['seo','social media','photoshop','python','react','sql','accounts','tally'].filter(function(w){return t.indexOf(w)>-1});
+    var total=hit.length+extra.length,pct=total?Math.round(hit.length/total*100):0;
+    out.innerHTML=total?('<div class="bar"><i id="fill"></i></div><strong>'+pct+T('% match')+'</strong><p style="margin:8px 0 4px">'+T('Skills that match:')+'</p>'+(hit.map(function(s){return '<span class="tag">'+s+'</span>'}).join('')||'<span class="hint">'+T('None found')+'</span>')+(extra.length?'<p style="margin:8px 0 4px">'+T('Asked for, still to learn:')+'</p>'+extra.map(function(s){return '<span class="tag no">'+s+'</span>'}).join(''):'')):'<p>'+T('No matching skills found. Try adding tools like HTML, WordPress or Excel.')+'</p>';
+    var f=document.getElementById('fill');if(f)requestAnimationFrame(function(){requestAnimationFrame(function(){f.style.width=pct+'%'})});
+  });
+})();
+</script>
+</body>
+</html>
