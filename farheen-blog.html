@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Delicious Daily Recipes – Farheen Khan’s Blog</title>
+<meta name="claude:search" content="Blog landing page for Delicious Daily Recipes, the Blogger blog of Farheen Khan from Delhi. Animated neon purple page with floating food emojis, a large Read the blog button, and link cards to the Blogger site, the portfolio and LinkedIn. Dark and light modes.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f5f5f9;--ink:#15101f;--card:#fff;--line:#e0dcee;--or:#7c2ae8;--or2:#c026d3;--mut:#5a5470;--glow:rgba(124,42,232,.22);--ot:#6d1fd1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#07040f;--ink:#f3eeff;--card:#120a22;--line:#2c1b4d;--or:#a855f7;--or2:#d946ef;--mut:#b3a6d1;--glow:rgba(168,85,247,.32);--ot:#c084fc}}
+:root[data-theme="dark"]{--bg:#07040f;--ink:#f3eeff;--card:#120a22;--line:#2c1b4d;--or:#a855f7;--or2:#d946ef;--mut:#b3a6d1;--glow:rgba(168,85,247,.32);--ot:#c084fc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 80% 8%,var(--glow),transparent 45%) no-repeat,radial-gradient(circle at 8% 70%,var(--glow),transparent 40%) no-repeat,var(--bg);color:var(--ink);font:16px/1.65 "Trebuchet MS","Segoe UI",system-ui,sans-serif;overflow-x:hidden;transition:background-color .5s,color .5s}
+a{color:inherit}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.top b{font:700 1.1rem Georgia,serif;color:var(--ot)}
+.tg{border:2px solid var(--or);background:transparent;color:var(--ink);border-radius:999px;padding:5px 14px;font-weight:700;font-size:.85rem;font-family:inherit;cursor:pointer}
+.tg:hover,.tg:focus-visible{background:var(--or);color:#fff;outline:none}
+.hero{position:relative;text-align:center;padding:60px 0 40px;min-height:70vh;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.eyebrow{color:var(--ot);font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.85rem;animation:up .8s both}
+h1{font:700 clamp(2.6rem,9vw,5.6rem)/1.05 Georgia,serif;margin:14px 0;letter-spacing:-.02em;background:linear-gradient(90deg,var(--or),var(--or2),var(--or));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:fade 1.2s .1s both,flow 6s linear infinite;filter:drop-shadow(0 0 16px var(--glow))}
+.hero p{max-width:46ch;color:var(--mut);font-size:1.1rem;animation:up .9s .5s both}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:22px;animation:up .9s .7s both}
+.btn{border:2px solid var(--or);background:linear-gradient(135deg,var(--or),var(--or2));color:#fff;box-shadow:0 4px 18px var(--glow);font-weight:700;font-size:16px;padding:13px 26px;border-radius:999px;text-decoration:none;transition:transform .25s,box-shadow .25s}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:none}
+.btn:hover,.btn:focus-visible{transform:translateY(-3px) rotateX(14deg);box-shadow:0 0 28px var(--or);outline:none}
+.fl{position:absolute;font-size:2.4rem;opacity:.85;animation:bob 6s ease-in-out infinite;filter:drop-shadow(0 6px 10px var(--glow))}
+.fl:nth-of-type(1){left:4%;top:14%}.fl:nth-of-type(2){right:6%;top:10%;animation-delay:-2s}.fl:nth-of-type(3){left:10%;bottom:10%;animation-delay:-4s}.fl:nth-of-type(4){right:9%;bottom:14%;animation-delay:-1s}
+h2{font:700 2rem Georgia,serif;margin:30px 0 18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;perspective:900px;padding-bottom:50px}
+.card{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--or);border-radius:16px;padding:22px;box-shadow:0 8px 30px rgba(0,0,0,.12),0 0 26px -8px var(--or);transition:transform .35s,box-shadow .35s;opacity:0;animation:up .8s both}
+.card:nth-child(1){animation-delay:.9s}.card:nth-child(2){animation-delay:1.05s}.card:nth-child(3){animation-delay:1.2s}
+.card:hover,.card:focus-visible{transform:rotateX(8deg) rotateY(-8deg) translateY(-6px);box-shadow:0 14px 36px rgba(0,0,0,.2),0 0 30px -2px var(--or);outline:none}
+.card b{display:block;font:700 1.3rem Georgia,serif}
+.card span{display:block;color:var(--mut);word-break:break-all;margin:6px 0 10px;font-size:.92rem}
+.card em{font-style:normal;color:var(--ot);font-weight:700}
+footer{text-align:center;color:var(--mut);padding:10px 0 40px}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0;filter:blur(10px);letter-spacing:.14em}}
+@keyframes flow{to{background-position:200% center}}
+@keyframes bob{50%{transform:translateY(-16px) rotate(6deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.card{opacity:1}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><b>Farheen Khan</b><button class="tg" id="th" type="button">Theme</button></div>
+  <header class="hero">
+    <span class="fl" aria-hidden="true">🍲</span><span class="fl" aria-hidden="true">🍰</span><span class="fl" aria-hidden="true">🥘</span><span class="fl" aria-hidden="true">🍪</span>
+    <div class="eyebrow">Blog by Farheen Khan</div>
+    <h1>Delicious Daily Recipes</h1>
+    <p>Welcome to my Blogger space. Tap the button below to read my recipes on the blog.</p>
+    <div class="btns">
+      <a class="btn" href="https://deliciousdailyrecipes26.blogspot.com" target="_blank" rel="noopener">Read the blog</a>
+      <a class="btn alt" href="https://claude.ai/artifact/Xm15aJmKNhZ2gqjuN9dRSX" target="_blank" rel="noopener">Back to portfolio</a>
+    </div>
+  </header>
+  <h2>Find me online</h2>
+  <div class="cards">
+    <a class="card" href="https://deliciousdailyrecipes26.blogspot.com" target="_blank" rel="noopener"><b>Blogger</b><span>deliciousdailyrecipes26.blogspot.com</span><em>Open blog →</em></a>
+    <a class="card" href="https://www.linkedin.com/in/farheen-usman-803841456" target="_blank" rel="noopener"><b>LinkedIn</b><span>linkedin.com/in/farheen-usman-803841456</span><em>Open profile →</em></a>
+    <a class="card" href="https://claude.ai/artifact/Xm15aJmKNhZ2gqjuN9dRSX" target="_blank" rel="noopener"><b>Portfolio</b><span>My skills, education and contact</span><em>Open portfolio →</em></a>
+  </div>
+</div>
+<footer>© Farheen Khan · Delhi, India</footer>
+<script>
+(function(){
+  var r=document.documentElement,b=document.getElementById('th');
+  function cur(){return r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
+  function lab(){b.textContent=cur()==='dark'?'Light mode':'Dark mode'}
+  try{var s=localStorage.getItem('fk-theme');if(s==='light'||s==='dark')r.dataset.theme=s}catch(e){}
+  b.addEventListener('click',function(){var t=cur()==='dark'?'light':'dark';r.dataset.theme=t;try{localStorage.setItem('fk-theme',t)}catch(e){}lab()});
+  lab();
+})();
+</script>
+</body>
+</html>
